@@ -8,6 +8,7 @@ Each project is a single HTML file built with GPT-6.3 Astra — no engine and no
 
 - **[Atlantis](atlantis/)** — a sunken ancient city underwater, with a huge whale swimming over the ruins.
 - **[Eye of the Volcano](eye-of-the-volcano/)** — a sleeping dragon inside a volcano.
+- **[Kraken Storm](kraken-storm/)** — a giant kraken rising under a sailing ship in a night storm.
 
 ## How to run
 
